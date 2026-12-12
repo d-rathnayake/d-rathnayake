@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" aria-hidden="true">
+  <style>
+    .ln { stroke: #ff2e4d; stroke-opacity: .55; stroke-width: 2; stroke-dasharray: 2 10; }
+    .spark { fill: #36f1ff; animation: run 4s ease-in-out infinite alternate; }
+    @keyframes run { from { transform: translateX(0); } to { transform: translateX(1080px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <line class="ln" x1="0" y1="14" x2="1200" y2="14"/>
+  <circle class="spark" cx="60" cy="14" r="4"/>
+</svg>
